@@ -2,7 +2,7 @@
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
 		<loc>https://unganaturfotografer.se/</loc>
-		<lastmod>2026-10-13T19:28:02+00:00</lastmod>
+		<lastmod>2026-11-25T10:58:27+00:00</lastmod>
 		<image:image>
 			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026.jpg</image:loc>
 		</image:image>
@@ -3011,55 +3011,6 @@
 		</image:image>
 	</url>
 	<url>
-		<loc>https://unganaturfotografer.se/om-oss/</loc>
-		<lastmod>2026-10-13T19:28:16+00:00</lastmod>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/03/DSC03772.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/03/DSC03772-1024x683.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-1024x683.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/04/Sveriges-Unga-Naturfotografer-1024x768.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2023/10/Sveriges-Unga-Naturfotografer-logga-icon-hemsida-GRON-1024x704.png</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-1024x683.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/04/Sveriges-Unga-Naturfotografer-1024x768.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/Sveriges-Unga-Naturfotografer-logga-hemsida-GRON.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/03/DSC03772-1024x683.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/04/Sveriges-Unga-Naturfotografer-1024x768.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2023/10/Sveriges-Unga-Naturfotografer-logga-icon-hemsida-GRON-1024x704.png</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-1024x683.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-8-1024x683.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-5-1024x683.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-6-1024x683.jpg</image:loc>
-		</image:image>
-	</url>
-	<url>
 		<loc>https://unganaturfotografer.se/medlemmar/</loc>
 		<lastmod>2026-10-13T19:30:07+00:00</lastmod>
 		<image:image>
@@ -3352,8 +3303,76 @@
 		</image:image>
 	</url>
 	<url>
+		<loc>https://unganaturfotografer.se/om-oss/</loc>
+		<lastmod>2026-11-25T10:58:40+00:00</lastmod>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/03/DSC03772.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/03/DSC03772-1024x683.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-1024x683.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/04/Sveriges-Unga-Naturfotografer-1024x768.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2023/10/Sveriges-Unga-Naturfotografer-logga-icon-hemsida-GRON-1024x704.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-1024x683.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/04/Sveriges-Unga-Naturfotografer-1024x768.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/Sveriges-Unga-Naturfotografer-logga-hemsida-GRON.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/03/DSC03772-1024x683.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/04/Sveriges-Unga-Naturfotografer-1024x768.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2023/10/Sveriges-Unga-Naturfotografer-logga-icon-hemsida-GRON-1024x704.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-1024x683.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-8-1024x683.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-5-1024x683.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-6-1024x683.jpg</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://unganaturfotografer.se/fotoartiklar/18-arige-naturfotografen-fotade-lodjursungar-i-skane/</loc>
+		<lastmod>2026-11-25T11:00:22+00:00</lastmod>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/10/Denat_Lahi_Lodjursungar_Skane_WEB_MG_7454.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/10/Denat_Lahi_Lodjursungar_Skane_WEB_MG_7454-1024x683.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/06/Denat_Lahi_Wildlife_Photographer_Behind_The_Scenes-1024x683.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/11/Denat_Lahi_Lodjursfamilj_Skane_WEB-1024x683.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/10/Denat_Lahi_Lodjursungar_Skane_WEB_MG_7454-1024x683.jpg</image:loc>
+		</image:image>
+	</url>
+	<url>
 		<loc>https://unganaturfotografer.se/medlemmar/denat-lahi/</loc>
-		<lastmod>2026-10-16T14:39:53+00:00</lastmod>
+		<lastmod>2026-11-25T11:02:34+00:00</lastmod>
 		<image:image>
 			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Denat_Lahi_Portrait_Color_Best-1.jpg</image:loc>
 		</image:image>
@@ -3367,19 +3386,19 @@
 			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/06/Denat_Lahi_Wildlife_Photographer_Behind_The_Scenes-1024x683.jpg</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/02/WEB_MG_0905-1024x683.jpg</image:loc>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/11/Denat_Lahi_Lodjursfamilj_Skane_WEB-1024x683.jpg</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/11/WEBUSETHISMETADATA_MG_5822-1024x683.jpg</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/Rav1-1-1024x683.jpg</image:loc>
-		</image:image>
-		<image:image>
 			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/10/Denat_Lahi_Lodjursungar_Skane_WEB_MG_7454-1024x683.jpg</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/MG_2063WEB-1024x683.jpg</image:loc>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/02/WEB_MG_0905-1024x683.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/Rav1-1-1024x683.jpg</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/IMG_3114-v2WEB-1024x682.jpg</image:loc>
@@ -3413,22 +3432,6 @@
 		</image:image>
 		<image:image>
 			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/Rav3-1024x683.jpg</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc>https://unganaturfotografer.se/fotoartiklar/18-arige-naturfotografen-fotade-lodjursungar-i-skane/</loc>
-		<lastmod>2026-10-16T14:56:42+00:00</lastmod>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/10/Denat_Lahi_Lodjursungar_Skane_WEB_MG_7454.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/10/Denat_Lahi_Lodjursungar_Skane_WEB_MG_7454-1024x683.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/06/Denat_Lahi_Wildlife_Photographer_Behind_The_Scenes-1024x683.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/10/Denat_Lahi_Lodjursungar_Skane_WEB_MG_7454-1024x683.jpg</image:loc>
 		</image:image>
 	</url>
 </urlset>
