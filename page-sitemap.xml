@@ -2,7 +2,7 @@
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
 		<loc>https://unganaturfotografer.se/</loc>
-		<lastmod>2026-12-06T18:47:49+00:00</lastmod>
+		<lastmod>2026-12-06T19:12:45+00:00</lastmod>
 		<image:image>
 			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026.jpg</image:loc>
 		</image:image>
@@ -22,6 +22,9 @@
 			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/01/DSC02024-Matilda-Modig-1024x789.jpg</image:loc>
 		</image:image>
 		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/10/DSC05864-Bo_Photography-1024x723.jpg</image:loc>
+		</image:image>
+		<image:image>
 			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/Pressbild2-Gustav-Parenmark-696x1024.jpg</image:loc>
 		</image:image>
 		<image:image>
@@ -31,25 +34,22 @@
 			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/09/9K0A2827-Hannes-Burlin-1024x683.jpg</image:loc>
 		</image:image>
 		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/06/IMG_7077-emma-sandstedt-1024x1024.jpg</image:loc>
+		</image:image>
+		<image:image>
 			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/06/2cd8278a-6d55-474e-a406-4eeb7206bbbd-Brian-Lofkvist-768x1024.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/bild-Love-Hagstrom-813x1024.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/19-natur-foto-1024x693.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/insta-profil-bild-fliluren.png</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/06/IMG_9303-Sigge-Alfredsson-1024x780.jpg</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/A2A3066-Enhanced-NR-Buster-Wesslander-1024x576.jpg</image:loc>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/IMG_5279-Hugo-Isaksson-768x1024.jpg</image:loc>
 		</image:image>
 		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/Snapchat-964328664-Nikolai-Linander-1024x819.jpg</image:loc>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/10/inbound4501360614983577075-Albin-Wangman-683x1024.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/IMG-20250809-WA0000-Rasmus-Olsson-1024x768.jpg</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-1024x683.jpg</image:loc>
@@ -1633,71 +1633,6 @@
 		</image:image>
 	</url>
 	<url>
-		<loc>https://unganaturfotografer.se/medlemmar/benjamin-ipsonius/</loc>
-		<lastmod>2026-06-13T13:56:54+00:00</lastmod>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/06/Screenshot_20250907-1004202-Benjamin-Ipsonius.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/06/Screenshot_20250907-1004202-Benjamin-Ipsonius-698x1024.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/06/DSC_0358-Benjamin-Ipsonius-1024x681.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/06/DS1_8542_170-Benjamin-Ipsonius-1024x684.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/06/DS1_6665_068-Benjamin-Ipsonius-1024x684.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/06/Screenshot_20250907-1004202-Benjamin-Ipsonius-698x1024.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/06/DS1_6665_068-Benjamin-Ipsonius-1024x684.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/06/DS1_8542_170-Benjamin-Ipsonius-1024x684.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/06/DSC_0358-Benjamin-Ipsonius-1024x681.jpg</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc>https://unganaturfotografer.se/kontakt/</loc>
-		<lastmod>2026-06-13T13:57:08+00:00</lastmod>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/Ravar-Rydeback-457-Johan-Thelander_processed_by_imagy.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/03/DSC03772-1024x683.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/Ravar-Rydeback-457-Johan-Thelander_processed_by_imagy-1024x656.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/Rav1-1-1024x683.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/IMG_9694-2-Elliot-Nilsson-1024x683.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/Denat-Lahi-1024x623.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/1000002487-Gabriel-Emanuelsson-1024x683.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/IMG-20250809-WA0000-Rasmus-Olsson-1024x768.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/1000001897-Gabriel-Emanuelsson-819x1024.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2023/10/Sveriges-Unga-Naturfotografer-logga-icon-hemsida-GRON-1024x704.png</image:loc>
-		</image:image>
-	</url>
-	<url>
 		<loc>https://unganaturfotografer.se/medlemmar/lili-chen/</loc>
 		<lastmod>2026-06-25T13:13:21+00:00</lastmod>
 		<image:image>
@@ -3011,55 +2946,6 @@
 		</image:image>
 	</url>
 	<url>
-		<loc>https://unganaturfotografer.se/om-oss/</loc>
-		<lastmod>2026-11-25T10:58:40+00:00</lastmod>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/03/DSC03772.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/03/DSC03772-1024x683.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-1024x683.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/04/Sveriges-Unga-Naturfotografer-1024x768.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2023/10/Sveriges-Unga-Naturfotografer-logga-icon-hemsida-GRON-1024x704.png</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-1024x683.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/04/Sveriges-Unga-Naturfotografer-1024x768.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/Sveriges-Unga-Naturfotografer-logga-hemsida-GRON.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/03/DSC03772-1024x683.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/04/Sveriges-Unga-Naturfotografer-1024x768.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2023/10/Sveriges-Unga-Naturfotografer-logga-icon-hemsida-GRON-1024x704.png</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-1024x683.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-8-1024x683.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-5-1024x683.jpg</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-6-1024x683.jpg</image:loc>
-		</image:image>
-	</url>
-	<url>
 		<loc>https://unganaturfotografer.se/fotoartiklar/18-arige-naturfotografen-fotade-lodjursungar-i-skane/</loc>
 		<lastmod>2026-11-25T11:00:22+00:00</lastmod>
 		<image:image>
@@ -3144,7 +3030,7 @@
 	</url>
 	<url>
 		<loc>https://unganaturfotografer.se/medlemmar/</loc>
-		<lastmod>2026-12-06T19:01:51+00:00</lastmod>
+		<lastmod>2026-12-06T19:08:33+00:00</lastmod>
 		<image:image>
 			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026.jpg</image:loc>
 		</image:image>
@@ -3432,6 +3318,120 @@
 		</image:image>
 		<image:image>
 			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/1000006981-Oscar-Dahl-768x1024.jpg</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://unganaturfotografer.se/kontakt/</loc>
+		<lastmod>2026-12-06T19:12:28+00:00</lastmod>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/Ravar-Rydeback-457-Johan-Thelander_processed_by_imagy.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-1024x683.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/Ravar-Rydeback-457-Johan-Thelander_processed_by_imagy-1024x656.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/Rav1-1-1024x683.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/IMG_9694-2-Elliot-Nilsson-1024x683.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/Denat-Lahi-1024x623.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/1000002487-Gabriel-Emanuelsson-1024x683.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/IMG-20250809-WA0000-Rasmus-Olsson-1024x768.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/1000001897-Gabriel-Emanuelsson-819x1024.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2023/10/Sveriges-Unga-Naturfotografer-logga-icon-hemsida-GRON-1024x704.png</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://unganaturfotografer.se/om-oss/</loc>
+		<lastmod>2026-12-06T19:13:08+00:00</lastmod>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/03/DSC03772.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/03/DSC03772-1024x683.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-1024x683.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/04/Sveriges-Unga-Naturfotografer-1024x768.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2023/10/Sveriges-Unga-Naturfotografer-logga-icon-hemsida-GRON-1024x704.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-1024x683.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/04/Sveriges-Unga-Naturfotografer-1024x768.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2025/08/Sveriges-Unga-Naturfotografer-logga-hemsida-GRON.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/03/DSC03772-1024x683.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/04/Sveriges-Unga-Naturfotografer-1024x768.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2023/10/Sveriges-Unga-Naturfotografer-logga-icon-hemsida-GRON-1024x704.png</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-1024x683.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-8-1024x683.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-5-1024x683.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/08/Sveriges_Unga_Naturfotografer_Planket_2026-6-1024x683.jpg</image:loc>
+		</image:image>
+	</url>
+	<url>
+		<loc>https://unganaturfotografer.se/medlemmar/benjamin-ipsonius/</loc>
+		<lastmod>2026-12-06T19:15:19+00:00</lastmod>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/06/Screenshot_20250907-1004202-Benjamin-Ipsonius.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/06/Screenshot_20250907-1004202-Benjamin-Ipsonius-698x1024.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/06/DSC_0358-Benjamin-Ipsonius-1024x681.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/06/DS1_8542_170-Benjamin-Ipsonius-1024x684.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/06/DS1_6665_068-Benjamin-Ipsonius-1024x684.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/06/Screenshot_20250907-1004202-Benjamin-Ipsonius-698x1024.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/06/DS1_6665_068-Benjamin-Ipsonius-1024x684.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/06/DS1_8542_170-Benjamin-Ipsonius-1024x684.jpg</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://unganaturfotografer.se/wp-content/uploads/2026/06/DSC_0358-Benjamin-Ipsonius-1024x681.jpg</image:loc>
 		</image:image>
 	</url>
 </urlset>
